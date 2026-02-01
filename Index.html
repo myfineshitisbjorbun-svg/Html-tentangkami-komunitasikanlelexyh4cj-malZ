@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xy H4CK Community</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #1a1a1a, #0b0b0b);
+    color: #e6e6e6;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.wrapper {
+    max-width: 1000px;
+    margin: auto;
+    padding: 70px 25px 120px;
+    position: relative;
+    z-index: 5;
+    text-align: center;
+}
+
+.logo {
+    width: 260px;
+    max-width: 85%;
+    margin-bottom: 30px;
+    filter:
+        drop-shadow(0 0 12px rgba(255,255,255,0.35))
+        drop-shadow(0 0 35px rgba(255,255,255,0.25));
+    animation: logoGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes logoGlow {
+    from {
+        filter:
+            drop-shadow(0 0 12px rgba(255,255,255,0.35))
+            drop-shadow(0 0 30px rgba(255,255,255,0.2));
+    }
+    to {
+        filter:
+            drop-shadow(0 0 22px rgba(255,255,255,0.7))
+            drop-shadow(0 0 55px rgba(255,255,255,0.4));
+    }
+}
+
+h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(255,255,255,0.3);
+}
+
+.subtitle {
+    color: #b5b5b5;
+    font-size: 1.1rem;
+    margin-bottom: 45px;
+}
+
+.card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 35px;
+    text-align: left;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 35px rgba(0,0,0,0.6);
+    animation: fadeUp 1.2s ease;
+}
+
+.section {
+    margin-top: 35px;
+}
+
+.section h2 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.section p,
+.section li {
+    line-height: 1.8;
+    color: #d9d9d9;
+}
+
+.section ul {
+    padding-left: 20px;
+}
+
+.section li {
+    margin-bottom: 10px;
+}
+
+.hl {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.footer {
+    margin-top: 55px;
+    font-size: 0.85rem;
+    color: #8a8a8a;
+}
+
+/* ORB */
+.orb {
+    position: fixed;
+    bottom: -220px;
+    right: -240px;
+    width: 520px;
+    height: 380px;
+    background: radial-gradient(
+        ellipse at top left,
+        #ffffff,
+        #9c9c9c,
+        #2a2a2a
+    );
+    border-radius: 60% 40% 55% 45%;
+    filter: blur(1px);
+    opacity: 0.9;
+    animation: orbFloat 6s ease-in-out infinite;
+    z-index: 1;
+    pointer-events: none;
+}
+
+@keyframes orbFloat {
+    0% { transform: translate(0, 0); }
+    25% { transform: translate(-18px, -10px); }
+    50% { transform: translate(-5px, -22px); }
+    75% { transform: translate(-15px, -10px); }
+    100% { transform: translate(0, 0); }
+}
+
+@media (max-width: 600px) {
+    h1 { font-size: 2.4rem; }
+    .card { padding: 25px; }
+    .orb {
+        width: 420px;
+        height: 300px;
+        bottom: -200px;
+        right: -220px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="orb"></div>
+
+<div class="wrapper">
+    <img
+        src="https://i.postimg.cc/Pqzsk7gK/Background-Eraser-20260128-173856882.png"
+        alt="Xy H4CK Logo"
+        class="logo"
+    >
+
+    <h1>Xy H4CK</h1>
+    <div class="subtitle">Dark Digital Community • Knowledge • Exploration</div>
+
+    <div class="card">
+        <p>
+            <span class="hl">Xy H4CK</span> adalah komunitas hacker atau peretas dari
+            berbagai kalangan, termasuk
+            <span class="hl">white hat</span>,
+            <span class="hl">grey hat</span>,
+            dan <span class="hl">black hat</span>.
+            Komunitas ini dibentuk sebagai ruang untuk berbagi pengetahuan,
+            belajar bersama, serta menyebarkan informasi seputar dunia digital.
+        </p>
+
+        <p>
+            Komunitas ini dibuat oleh <span class="hl">Wanz</span> (nama samaran)
+            dan dibangun pada <span class="hl">Januari 2026</span>.
+            Xy H4CK hadir sebagai wadah eksplorasi teknologi,
+            pemahaman sistem, dan diskusi keamanan digital.
+        </p>
+
+        <p>
+            Xy H4CK mendukung berbagai aksi digital,
+            baik yang bersifat berbahaya maupun tidak berbahaya,
+            dengan tujuan memperluas wawasan,
+            meningkatkan kemampuan teknis,
+            serta memahami dampak dan risiko di dunia siber.
+        </p>
+
+        <!-- VISI -->
+        <div class="section">
+            <h2>Visi</h2>
+            <p>
+                Menjadi komunitas digital yang solid, terbuka, dan berpengaruh
+                dalam pengembangan pengetahuan keamanan serta eksplorasi teknologi,
+                dengan tetap memahami batas, risiko, dan dampak dunia siber.
+            </p>
+        </div>
+
+        <!-- MISI -->
+        <div class="section">
+            <h2>Misi</h2>
+            <ul>
+                <li>Menyediakan ruang berbagi pengetahuan dan informasi seputar dunia hacking dan keamanan digital.</li>
+                <li>Mendorong pembelajaran mandiri, diskusi terbuka, dan pengembangan kemampuan teknis anggota.</li>
+                <li>Membangun komunitas yang kritis, sadar risiko, dan memahami konsekuensi dari setiap aksi digital.</li>
+                <li>Menjadi wadah eksplorasi teknologi tanpa membatasi latar belakang dan tingkat kemampuan.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 Xy H4CK Community • Dark Knowledge Movement
+    </div>
+</div>
+
+</body>
+              </html>
